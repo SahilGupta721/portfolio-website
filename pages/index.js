@@ -1,6 +1,8 @@
 import Head from "next/head";
 import Navbar from "../components/Navbar";
 import HomeSection from "../components/Home";
+import Experience from "../components/Experience";
+import Projects from "../components/Projects";
 import About from "../components/About";
 import Footer from "../components/Footer";
 
@@ -13,6 +15,8 @@ export default function IndexPage() {
       </Head>
       <Navbar />
       <HomeSection />
+      <Projects />
+      <Experience />
       <About />
       <Footer />
     </>

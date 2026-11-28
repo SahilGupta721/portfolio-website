@@ -1,10 +1,25 @@
 export const projects = [
+  {
+    id: 10,
+    name: "INN-SIGHT",
+    description:
+      "Stress-tests hotel designs against real Toronto weather extremes and writes sourced investor memos using a multi-agent Gemini briefing.",
+    image: null, // add /inn-sight.png to public/ and put the path here
+    featured: true,
+    award: "🏆 Winner · Hack the 6ix 2026 · MLH Best Use of Gemini",
+    category: "AI/ML",
+    link: "https://devpost.com/software/inn-sight-know-what-to-build-before-you-build-it",
+    technologies: ["Next.js", "FastAPI", "Gemini", "MongoDB Atlas", "Three.js", "Auth0"],
+    type: "team",
+    github: "https://github.com/Minifigures/hack_the_6ix",
+    youtube: "https://www.youtube.com/watch?v=Ku94_00_FNg&t=1s",
+  },
 
   {
     id: 8,
     name: "CodeyVillage",
     description:
-      "A gamified multiplayer productivity platform where developers earn in-game coins by solving LeetCode problems, pushing GitHub commits, and submitting job applications, then spend them to build and decorate a shared pixel-art island with friends in real time.",
+      "A multiplayer game where developers earn coins for solving LeetCode problems and pushing commits, then build a shared pixel-art island with friends.",
     image: "/CodeyVillage.png",
     featured: true,
     award: "🏆 Winner · GDG Hacks 3",
@@ -31,7 +46,7 @@ export const projects = [
     id: 9,
     name: "BrailleQuest",
     description:
-      "An audio story game that teaches braille to visually impaired kids through quests and physical interaction. Players press braille patterns on a 3D-printed Makey Makey controller to build letters, unlock spells, solve puzzles, and progress through an accessible fantasy adventure narrated with AI-generated audio.",
+      "An audio story game that teaches braille to visually impaired kids, using a 3D-printed Makey Makey controller and an AI-narrated fantasy adventure.",
     image: "/braillequest.png",
     award: "🏆 Winner · HuskyHacks 2026",
     featured: true,
@@ -51,12 +66,37 @@ export const projects = [
     live: "https://braille-quest.vercel.app/",
     youtube: "https://www.youtube.com/watch?v=DxrkzQoPOzA&t=1s"
   },
+  {
+    id: 11,
+    name: "HackMatch",
+    description:
+      "Helps hackathon participants find their team. Browse open teams, find teammates, or build your own roster, with filters by role and goal.",
+    image: "/hackmatch.png",
+    imageFit: "full", // show the whole screenshot instead of cropping it to the card
+    featured: true,
+    category: "Web App",
+    link: "https://github.com/comp313-g1/HackMatch",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "Supabase",
+      "PostgreSQL",
+      "Firebase",
+    ],
+    type: "team",
+    github: "https://github.com/comp313-g1/HackMatch",
+    live: "https://hack-match-eight-ruddy.vercel.app",
+  },
 
   {
     id: 1,
     name: "Credit Card Fraud Detection System",
     description:
-      "An end-to-end AI system that detects fraudulent credit card transactions using machine learning, featuring a FastAPI backend and a React dashboard for real-time insights and KPI visualization.",
+      "Detects fraudulent credit card transactions with machine learning, using a FastAPI backend and a React dashboard for live insights.",
     image: "/fraud.webp",
     featured: true,
     //award: "🏆 1st Place · GDG Hacks 3",
@@ -81,7 +121,7 @@ export const projects = [
     id: 2,
     name: "Mac-A-Park: Smart Parking Detection System",
     description:
-      "A real-time smart parking system using CCTV and YOLO-based computer vision to detect slot occupancy, providing live availability updates that help drivers find spots while reducing congestion and emissions.",
+      "A smart parking system that uses CCTV and YOLO computer vision to detect open spots and show live availability to drivers.",
     image: "/mac-a-park.png",
     featured: true,
     category: "Computer Vision",
@@ -107,7 +147,7 @@ export const projects = [
     id: 3,
     name: "ConnectKingston",
     description:
-      "ConnectKingston is a civic-tech platform that centralizes volunteer opportunities in Kingston and uses AI recommendations to match residents to roles based on skills, interests, location, and availability.",
+      "A civic-tech platform that gathers Kingston's volunteer opportunities and uses AI to match residents to roles by skills, interests and availability.",
     image: "/connectkingston.png",
     featured: true,
     category: "Civic Tech",
@@ -131,7 +171,7 @@ export const projects = [
     id: 4,
     name: "EcoSphere",
     description:
-      "A team-built environmental SaaS platform using AI and live data to monitor forests, track biodiversity, and deliver climate alerts, empowering communities to protect land and sustainability goals.",
+      "An environmental platform that uses AI and live data to monitor forests, track biodiversity and send climate alerts to communities.",
     image: "/Eco-Sphere.png",
     featured: true,
     category: "Environmental",
@@ -146,7 +186,7 @@ export const projects = [
     id: 5,
     name: "InterviewPrep",
     description:
-      "A solo-built AI interview practice app that generates role-specific questions from job postings, analyzes video responses, and delivers personalized feedback to improve clarity, confidence, and hiring readiness.",
+      "A solo-built AI interview practice app that generates questions from job postings and gives feedback on your video answers.",
     image: "/interviewprep.png",
     featured: true,
     category: "AI Mentor",
@@ -162,7 +202,7 @@ export const projects = [
     description:
       "Visualize live weather data with Python-generated charts and dynamic, temperature-responsive UI.",
     image: "/winter-weather.png",
-    featured: true,
+    featured: false,
     category: "Data Visualization",
     link: "https://github.com/SahilGupta721/VizWeather_frontend",
     technologies: ["Python", "React", "JavaScript"],
