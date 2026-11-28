@@ -6,7 +6,7 @@ export const projects = [
       "Stress-tests hotel designs against real Toronto weather extremes and writes sourced investor memos using a multi-agent Gemini briefing.",
     image: null, // add /inn-sight.png to public/ and put the path here
     featured: true,
-    award: "🏆 Winner · MLH Best Use of Gemini",
+    award: "🏆 Winner · Hack the 6ix 2026 · MLH Best Use of Gemini",
     category: "AI/ML",
     link: "https://devpost.com/software/inn-sight-know-what-to-build-before-you-build-it",
     technologies: ["Next.js", "FastAPI", "Gemini", "MongoDB Atlas", "Three.js", "Auth0"],

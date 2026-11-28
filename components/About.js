@@ -42,10 +42,6 @@ export default function About() {
                   <a href="https://github.com/sahilgupta721" target="_blank" rel="noopener noreferrer" className="font-semibold text-white no-underline hover:text-gray-200">GitHub →</a>
                 </div>
               </div>
-              <div className="flex items-center gap-4">
-                <img src="/linkedin-qr.png" alt="QR code linking to Sahil's LinkedIn profile" className="h-28 w-28 rounded-xl bg-white p-1.5" />
-                <p className="max-w-[8rem] text-sm leading-6 text-gray-300">Scan to open my LinkedIn</p>
-              </div>
             </div>
           </div>
           <div className="pointer-events-none absolute -right-20 -top-20 z-0 h-80 w-80 rounded-full bg-[rgba(216,125,107,0.1)] blur-[3rem]" />

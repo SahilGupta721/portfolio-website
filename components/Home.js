@@ -1,5 +1,5 @@
-import { FaGithub, FaYoutube, FaLinkedin } from "react-icons/fa";
-import { HiExternalLink, HiArrowRight } from "react-icons/hi";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { HiArrowRight } from "react-icons/hi";
 import SectionLabel from "./SectionLabel";
 
 export default function Home() {
@@ -28,11 +28,8 @@ export default function Home() {
               </a>
             </div>
             <div className="relative flex items-center gap-4 border-t border-gray-200 pt-6">
-              <img src="/linkedin-qr.png" alt="QR code linking to Sahil's LinkedIn profile" className="h-20 w-20 rounded-lg border border-gray-200 bg-white p-1" />
-              <div className="text-sm text-gray-600">
-                <p className="flex items-center gap-2 font-semibold text-gray-900"><FaLinkedin /> Scan to connect on LinkedIn</p>
-                <p className="mt-1">or visit <a href="https://github.com/SahilGupta721" target="_blank" rel="noopener noreferrer" className="font-semibold text-gray-900 hover:text-[#c76b51]">GitHub</a></p>
-              </div>
+              <a href="https://linkedin.com/in/sahilgupta123" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-gray-900 no-underline hover:text-[#c76b51]"><FaLinkedin size={18} /> LinkedIn</a>
+              <a href="https://github.com/SahilGupta721" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-gray-900 no-underline hover:text-[#c76b51]"><FaGithub size={18} /> GitHub</a>
             </div>
           </div>
         </div>

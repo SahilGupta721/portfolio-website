@@ -38,8 +38,8 @@ export const experience = [
     role: "Project Support Analyst (Co-op)",
     dates: "September 2025 – December 2025",
     summary:
-      "Analyzed ~80,000 project and contractor records in Power BI and DAX to give teams more accurate reporting on tight deadlines. Documented 15+ workflows for a Planview system upgrade and validated Copilot AI outputs across 200+ projects.",
-    tags: ["Power BI", "DAX", "Planview", "Microsoft Copilot"],
+      "Analyzed ~80,000 project and contractor records in Power BI and DAX to give teams more accurate reporting on tight deadlines. Documented 15+ workflows for a Planview system upgrade and validated Microsoft Fabric AI outputs across 200+ projects. Also ran data quality checks, and researched Power BI dashboard best practices and presented recommendations to senior stakeholders.",
+    tags: ["Power BI", "DAX", "Excel", "Microsoft Fabric", "Planview", "Data Validation"],
     initials: "ON",
     tile: "bg-[#fde8e2] text-[#b64025]",
     logo: null,
