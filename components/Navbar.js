@@ -7,6 +7,7 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const navLinks = [
     { id: "projects", label: "Projects" },
+    { id: "experience", label: "Experience" },
     { id: "about", label: "About" },
     { id: "contact", label: "Contact" },
   ];
