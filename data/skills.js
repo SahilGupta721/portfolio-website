@@ -30,6 +30,7 @@ export const skills = [
       { name: "Express", icon: "SiExpress", color: "#111827" },
       { name: "FastAPI", icon: "SiFastapi", color: "#009688" },
       { name: "Firebase", icon: "SiFirebase", color: "#DD2C00" },
+      { name: "Supabase", icon: "SiSupabase", color: "#3ECF8E" },
       { name: "Auth0", icon: "SiAuth0", color: "#EB5424" },
     ],
   },

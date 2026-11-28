@@ -18,11 +18,11 @@ export default function Home() {
             <div className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-[rgba(216,125,107,0.1)] blur-[3rem]" />
             <div className="relative"><SectionLabel>Software Developer · Toronto</SectionLabel></div>
             <h1 className="font-playfair relative text-4xl font-bold leading-tight tracking-[-0.02em] sm:text-5xl lg:text-[clamp(2rem,4.5vh+0.5rem,3rem)]">
-              I build web apps with AI inside them, and I like seeing them used.
+              Full-stack developer. Hackathon winner. Builder of communities.
             </h1>
             <p className="relative max-w-[32rem] text-lg leading-8 text-gray-600 lg:text-base lg:leading-7">
-              Right now I&apos;m a developer intern at Savi Finance. I&apos;ve won three hackathons, including
-              MLH&apos;s Best Use of Gemini at Hack the 6ix, and I graduate from Centennial in December 2026.
+              Building AI tooling at Savi Finance and the web at Electrium Mobility. Founder of
+              CentennialHacks. Graduating from Centennial College, December 2026.
             </p>
             <div className="relative flex flex-wrap items-center gap-3">
               <a

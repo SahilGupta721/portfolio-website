@@ -21,7 +21,7 @@ export default function Projects() {
                       <span className="absolute left-4 top-4 z-10 rounded-full bg-yellow-400 px-3 py-1 text-xs font-semibold text-yellow-900 shadow-md">{p.award}</span>
                     )}
                     {p.image ? (
-                      <img src={p.image} alt={`${p.name} screenshot`} className="h-full w-full rounded-lg object-cover shadow-[0_4px_8px_rgba(0,0,0,0.1),0_6px_20px_rgba(0,0,0,0.08)] transition-transform duration-500 group-hover:-translate-y-1" />
+                      <img src={p.image} alt={`${p.name} screenshot`} className={`rounded-lg shadow-[0_4px_8px_rgba(0,0,0,0.1),0_6px_20px_rgba(0,0,0,0.08)] transition-transform duration-500 group-hover:-translate-y-1 ${p.imageFit === "full" ? "h-auto max-h-full w-full object-contain" : "h-full w-full object-cover"}`} />
                     ) : (
                       <span className="font-playfair text-4xl font-bold text-gray-900">{p.name}</span>
                     )}

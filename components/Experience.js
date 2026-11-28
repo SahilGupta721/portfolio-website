@@ -12,9 +12,16 @@ export default function Experience() {
         <ol className="mt-12 flex max-w-[52rem] flex-col gap-5">
           {experience.map((e) => (
             <li key={e.company} className="flex gap-5">
-              <div className={`flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-gray-200 text-sm font-bold ${e.logo ? "bg-white" : e.tile}`}>
-                {e.logo ? <img src={e.logo} alt={`${e.company} logo`} className="h-full w-full object-contain p-2" /> : e.initials}
-              </div>
+              {(() => {
+                const tile = (
+                  <div className={`flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-gray-200 text-sm font-bold transition-transform duration-200 ${e.url ? "hover:scale-105" : ""} ${e.logo ? "bg-white" : e.tile}`}>
+                    {e.logo ? <img src={e.logo} alt={`${e.company} logo`} className={`h-full w-full ${e.logoFull ? "object-cover" : "object-contain p-2"}`} /> : e.initials}
+                  </div>
+                );
+                return e.url ? (
+                  <a href={e.url} target="_blank" rel="noopener noreferrer" aria-label={`${e.company} website`} className="shrink-0 self-start no-underline">{tile}</a>
+                ) : tile;
+              })()}
               <div className="flex-1 rounded-2xl border border-gray-200 bg-white px-6 py-5 transition-shadow duration-300 hover:shadow-[0_8px_20px_rgba(0,0,0,0.06)]">
                 <h3 className="text-lg font-bold text-gray-900">{e.role}</h3>
                 <p className="text-base text-gray-600">{e.company}</p>

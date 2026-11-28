@@ -9,15 +9,18 @@ export default function About() {
           <img src="/sahil_photo.png" alt="Sahil Gupta" className="mx-auto w-56 lg:mx-0 lg:w-64" />
           <div className="max-w-[44rem]">
             <SectionLabel>About Me</SectionLabel>
-            <h2 className="font-playfair mt-4 text-4xl font-bold tracking-[-0.02em] text-gray-900 sm:text-5xl">A bit about me</h2>
-            <p className="mt-6 text-lg leading-8 text-gray-600">
-              I&apos;m finishing the Software Engineering Technology program at Centennial College in
-              December 2026. Most of what I&apos;ve learned comes from building: internships, hackathons,
-              and side projects that real people can try.
+            <h2 className="font-playfair mt-4 text-4xl font-bold tracking-[-0.02em] text-gray-900 sm:text-5xl">Give me a problem and a deadline</h2>
+            <p className="mt-6 text-base leading-7 text-gray-600">
+              That&apos;s when I do my best work. At Savi Finance, I build the tools that let AI agents manage
+              customer accounts, from strengthening the MCP layer to shipping features for real users. At
+              Electrium Mobility, I build the React components behind their website revamp, working through code
+              reviews and pair programming. Before that, I worked in privacy and compliance at Centennial College
+              and as a project support analyst with the Government of Ontario.
             </p>
-            <p className="mt-4 text-lg leading-8 text-gray-600">
-              I&apos;m also the Entrepreneurial Lead for NOC-to-Work, an AI platform that matches resumes
-              and job postings to Canadian NOC codes. [ADD ONE PERSONAL LINE]
+            <p className="mt-4 text-base leading-7 text-gray-600">
+              Outside of work, I love hackathons. I&apos;ve won four, including MLH&apos;s Best Use of Gemini at
+              Hack the 6ix, and I founded CentennialHacks to bring that energy to my own college. I graduate from
+              Centennial College in December 2026 and I&apos;m always looking for the next problem worth taking on.
             </p>
           </div>
         </div>
