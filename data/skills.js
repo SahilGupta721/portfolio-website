@@ -10,10 +10,8 @@ export const skills = [
       { name: "TypeScript", icon: "SiTypescript", color: "#3178C6" },
       { name: "Python", icon: "SiPython", color: "#3776AB" },
       { name: "Java", icon: "SiOpenjdk", color: "#E76F00" },
-      { name: "C#", icon: "TbBrandCSharp", color: "#68217A" },
       { name: "SQL", icon: "TbSql", color: "#4B5563" },
       { name: "HTML", icon: "SiHtml5", color: "#E34F26", match: ["html5"], exact: true },
-      { name: "CSS", icon: "SiCss", color: "#663399", match: ["css3"], exact: true },
     ],
   },
   {
@@ -23,7 +21,6 @@ export const skills = [
       { name: "Next.js", icon: "SiNextdotjs", color: "#111827" },
       { name: "Tailwind CSS", icon: "SiTailwindcss", color: "#06B6D4" },
       { name: "Three.js", icon: "SiThreedotjs", color: "#111827" },
-      { name: "Figma", icon: "SiFigma", color: "#F24E1E" },
     ],
   },
   {
@@ -40,7 +37,6 @@ export const skills = [
     category: "AI & ML",
     items: [
       { name: "Gemini", icon: "SiGooglegemini", color: "#8E75B2", match: ["google-gemini"] },
-      { name: "OpenAI", icon: "SiOpenai", color: "#111827" },
       { name: "Cohere", short: "Co", match: ["cohere llm"] },
       { name: "LangChain", icon: "SiLangchain", color: "#1C3C3C" },
       { name: "MCP", icon: "SiModelcontextprotocol", color: "#111827" },
@@ -48,8 +44,6 @@ export const skills = [
       { name: "scikit-learn", icon: "SiScikitlearn", color: "#F7931E" },
       { name: "Hugging Face", icon: "SiHuggingface", color: "#E8B400" },
       { name: "YOLOv8", short: "YOLO" },
-      { name: "OpenCV", icon: "SiOpencv", color: "#5C3EE8" },
-      { name: "ElevenLabs", icon: "SiElevenlabs", color: "#111827" },
     ],
   },
   {
@@ -57,7 +51,7 @@ export const skills = [
     items: [
       { name: "MongoDB", icon: "SiMongodb", color: "#47A248" },
       { name: "MySQL", icon: "SiMysql", color: "#4479A1" },
-      { name: "Oracle", short: "ORCL" },
+      { name: "PostgreSQL", icon: "SiPostgresql", color: "#4169E1", match: ["postgres"] },
       { name: "Pandas", icon: "SiPandas", color: "#150458" },
       { name: "NumPy", icon: "SiNumpy", color: "#013243" },
       { name: "Power BI", icon: "TbChartBar", color: "#D9A800" },
@@ -66,9 +60,7 @@ export const skills = [
   {
     category: "Cloud & Tools",
     items: [
-      { name: "Google Cloud", icon: "SiGooglecloud", color: "#4285F4" },
       { name: "Azure", icon: "TbBrandAzure", color: "#0078D4" },
-      { name: "Vercel", icon: "SiVercel", color: "#111827" },
       { name: "Docker", icon: "SiDocker", color: "#2496ED" },
       { name: "Git", icon: "SiGit", color: "#F05032" },
       { name: "GitHub", icon: "SiGithub", color: "#111827" },
