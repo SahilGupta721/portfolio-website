@@ -1,6 +1,8 @@
+"use client";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { HiArrowRight } from "react-icons/hi";
 import SectionLabel from "./SectionLabel";
+import { scrollToSection } from "../lib/scrollToSection";
 
 export default function Home() {
 
@@ -23,7 +25,10 @@ export default function Home() {
               MLH&apos;s Best Use of Gemini at Hack the 6ix, and I graduate from Centennial in December 2026.
             </p>
             <div className="relative flex flex-wrap items-center gap-3">
-              <a href="#projects" className="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-6 py-3.5 text-base font-semibold text-white no-underline shadow-[0_10px_15px_rgba(0,0,0,0.1)] transition-all duration-200 hover:scale-105">
+              <a
+                href="#projects"
+                onClick={(e) => { e.preventDefault(); scrollToSection("projects"); }}
+                className="inline-flex items-center gap-2 rounded-2xl bg-gray-900 px-6 py-3.5 text-base font-semibold text-white no-underline shadow-[0_10px_15px_rgba(0,0,0,0.1)] transition-all duration-200 hover:scale-105">
                 View my work <HiArrowRight />
               </a>
             </div>

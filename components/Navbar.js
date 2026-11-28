@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
+import { scrollToSection } from "../lib/scrollToSection";
 // import { event } from "../lib/analytics";
 
 export default function Navbar() {
@@ -27,13 +28,7 @@ export default function Navbar() {
 
   const handleScroll = (id) => {
     setMenuOpen(false);
-    const section = document.getElementById(id);
-    const navbar = document.querySelector("header");
-    if (section) {
-      const navbarHeight = navbar ? navbar.offsetHeight : 80;
-      const top = section.getBoundingClientRect().top + window.scrollY - navbarHeight;
-      window.scrollTo({ top, behavior: "smooth" });
-    }
+    scrollToSection(id);
   };
 
   return (

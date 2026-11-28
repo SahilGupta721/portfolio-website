@@ -12,6 +12,7 @@ export const projects = [
     technologies: ["Next.js", "FastAPI", "Gemini", "MongoDB Atlas", "Three.js", "Auth0"],
     type: "team",
     github: "https://github.com/Minifigures/hack_the_6ix",
+    youtube: "https://www.youtube.com/watch?v=Ku94_00_FNg&t=1s",
   },
 
   {
